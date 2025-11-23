@@ -1,0 +1,169 @@
+.h1{
+    width: 100%;
+    text-decoration: underline;
+    text-align: center;
+    background:linear-gradient(to right, red, green, yellowgreen, yellow) ;
+}
+.h2{
+    height: 6rem;
+    width: 60%;
+    background-color: aqua;
+    border: 2px solid red;
+    border-radius: 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+}
+
+.main{
+    width: 100%;
+    border: 2px solid black;
+    background-color: aquamarine;
+    border-radius:40px ;
+    margin: 2rem 0rem 0rem 0rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.box1{
+    height: 7rem;
+    width: 20rem;
+    background-color: aqua;
+    border: 2px solid green;
+    text-align: center;
+    border-radius: 20px;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    font-weight: bold;
+}
+.box2{
+    height: 7rem;
+    width: 20rem;
+    background-color: aqua;
+    border: 2px solid green;
+    text-align: center;
+    border-radius: 20px;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    font-weight: bold;
+}
+.box3{
+    height: 7rem;
+    width: 20rem;
+    background-color: aqua;
+    border: 2px solid green;
+    text-align: center;
+    border-radius: 20px;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    font-weight: bold;
+}
+.box4{
+    height: 7rem;
+    width: 20rem;
+    background-color: aqua;
+    border: 2px solid green;
+    text-align: center;
+    border-radius: 20px;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    align-items: center;
+    font-weight: bold;
+    flex-wrap: wrap;
+}
+.h3{
+    width: 100%;
+    text-decoration: underline;
+    text-align: center;
+    background:linear-gradient(to right, red, yellow, red) ;
+    margin-top: 2rem;
+}
+.main1{
+    height: 14rem;
+    width: 100%;
+    background-color: aqua;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 6rem;
+    flex-wrap: wrap;
+    /* background: radial-gradient(to right, green, aqua, blue); */
+     /* background:radial-gradient(center, green, cyan, blue, cyan,green) ; */
+   background-image: radial-gradient(blue, aqua, green);
+} 
+.student{
+    height: 9rem;
+    width: 12rem;
+    background-color: yellow;
+    border: 2px solid red;
+    border-radius: 15px;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: underline;
+    text-decoration-color: rgb(138, 42, 42);
+    color: rgb(138, 42, 42);
+}
+
+
+.main3{
+    width: 100%;
+    border: 2px solid black;
+    background-color: white;
+    margin-top: 2rem;
+}
+.suggestion{
+    width: 100%;
+    text-align: center;
+    background-color: red;
+    margin-top: 1rem;
+    color: white;
+}
+.main4{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 21rem 21rem 21rem 10rem ;
+    grid-template-rows: repeat(2, auto);
+    grid-gap: 0.5rem;
+}
+.boxa{
+    background-color: rgb(142, 247, 177);
+    color: white;
+    text-align: center;
+    grid-column: 1/2;
+}
+.boxb{
+    background-color: rgb(128, 219, 249);
+    color: white;
+    text-align: center;
+    grid-column: 2/3;
+}
+.boxc{
+    background-color: rgb(88, 76, 253);
+    color: white;
+    text-align: center;
+    grid-column: 3/4;
+}
+.boxd{
+    background-color: black;
+    color: white;
+    text-decoration: underline;
+    text-align: center;
+    grid-column: 4/5;
+    grid-row: 1/3;
+    padding: 0.9rem 0;
+}
+.boxe{
+    background-color: rgb(206, 147, 7);
+    text-align: center;
+    color: white;
+    grid-column: 1/4; 
+}
+.luck{
+    width: 100%;
+    text-align: center;
+    background-color: aqua;
+    margin-top: 1rem;
+    color: rgb(5, 5, 5);
+}
